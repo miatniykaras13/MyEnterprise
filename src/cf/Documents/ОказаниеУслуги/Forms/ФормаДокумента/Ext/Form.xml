@@ -91,6 +91,12 @@
 						<Event name="OnChange">ПереченьНомеклатурыНоменклатураПриИзменении</Event>
 					</Events>
 				</InputField>
+				<InputField name="ПереченьНоменклатурыСтоимость" id="44">
+					<DataPath>Объект.ПереченьНоменклатуры.Стоимость</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПереченьНоменклатурыСтоимостьКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ПереченьНоменклатурыСтоимостьРасширеннаяПодсказка" id="46"/>
+				</InputField>
 				<InputField name="ПереченьНомеклатурыКоличество" id="35">
 					<DataPath>Объект.ПереченьНоменклатуры.Количество</DataPath>
 					<EditMode>EnterOnInput</EditMode>
@@ -139,6 +145,20 @@
 				<Command>AccumulationRegister.ОстаткиМатериалов.StandardCommand.OpenByRecorder</Command>
 				<Type>Auto</Type>
 				<CommandGroup>FormNavigationPanelGoTo</CommandGroup>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>AccumulationRegister.Продажи.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormNavigationPanelGoTo</CommandGroup>
+				<Index>1</Index>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>AccumulationRegister.СтоимостьМатериалов.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormNavigationPanelGoTo</CommandGroup>
+				<Index>2</Index>
 				<DefaultVisible>false</DefaultVisible>
 			</Item>
 		</NavigationPanel>

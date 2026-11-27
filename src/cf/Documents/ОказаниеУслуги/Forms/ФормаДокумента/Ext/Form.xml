@@ -92,7 +92,7 @@
 					</Events>
 				</InputField>
 				<InputField name="ПереченьНоменклатурыСтоимость" id="44">
-					<DataPath>Объект.ПереченьНоменклатуры.Стоимость</DataPath>
+					<DataPath>1/0:2907c5e3-73c0-46fe-ad04-374fd3d2f0e7/0:7bcc0c7f-9340-42df-a8ba-d1cd28d10cdb</DataPath>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ПереченьНоменклатурыСтоимостьКонтекстноеМеню" id="45"/>
 					<ExtendedTooltip name="ПереченьНоменклатурыСтоимостьРасширеннаяПодсказка" id="46"/>

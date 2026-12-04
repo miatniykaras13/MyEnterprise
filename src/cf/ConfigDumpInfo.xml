@@ -18,6 +18,12 @@
 			<Metadata name="AccumulationRegister.СтоимостьМатериалов.Dimension.Материал" id="5b5ed04d-9218-44c2-948c-60abe9ffe17f"/>
 			<Metadata name="AccumulationRegister.СтоимостьМатериалов.Resource.Стоимость" id="aebc3faf-cbc2-4455-922d-b005df7c0020"/>
 		</Metadata>
+		<Metadata name="Catalog.ВариантыНоменклатуры" id="a698c4d9-a2cc-4689-88e6-31135bd3144e" configVersion="23f95fd3ba4dff45aff9f7ae7d52d76f00000000"/>
+		<Metadata name="Catalog.ВариантыНоменклатуры.Form.ФормаСписка" id="40d275ed-1455-4ce6-86c0-64b883ebbb5f" configVersion="b3f51442178a8c42869cc898d1ac8aca00000000"/>
+		<Metadata name="Catalog.ВариантыНоменклатуры.Form.ФормаСписка.Form" id="40d275ed-1455-4ce6-86c0-64b883ebbb5f.0" configVersion="812f34d624131044a49286d608c5fb6c00000000"/>
+		<Metadata name="Catalog.ВариантыНоменклатуры.Form.ФормаЭлемента" id="1920841a-77bd-489b-8ae3-52cf10c4f04d" configVersion="911593412633f04c8f329ed5169fc60c00000000"/>
+		<Metadata name="Catalog.ВариантыНоменклатуры.Form.ФормаЭлемента.Form" id="1920841a-77bd-489b-8ae3-52cf10c4f04d.0" configVersion="01834f7eeff6584fa497a690a326002000000000"/>
+		<Metadata name="Catalog.ДополнительныеСвойстваНоменклатуры" id="7b16f73d-56c6-4547-9b58-3f5e71b29057" configVersion="1d4592f0aaf9fa49af56d72be1fd3ba800000000"/>
 		<Metadata name="Catalog.Клиенты" id="54488e58-05d7-46f2-bd7f-81791b22eb76" configVersion="629eb7603e41834994f4593bfc87fb9f00000000"/>
 		<Metadata name="Catalog.Номенклатура" id="a6d13b1a-2c47-44d0-898a-05fc24cf4c11" configVersion="1b253552d7404e41a29b8f7f726b3b1700000000">
 			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="a2e4a7d5-0ad5-4512-813b-6353a8e67619"/>
@@ -32,11 +38,12 @@
 			<Metadata name="Catalog.Сотрудники.TabularSection.ТрудоваяДеятельность" id="618c7b7c-0cf8-45b4-9f8c-b756b9f148bb"/>
 			<Metadata name="Catalog.Сотрудники.TabularSection.ТрудоваяДеятельность.Attribute.НачалоРаботы" id="a11a3af2-8228-4ccd-8a3e-4ffe007e5ffe"/>
 		</Metadata>
+		<Metadata name="ChartOfCharacteristicTypes.СвойстваНоменклатуры" id="f492a7f6-aeb1-49e1-a47d-1a6a65e57729" configVersion="a29b71a41912e54e93f5dc0ed3f8cca300000000"/>
 		<Metadata name="CommonModule.РаботаСДокументами" id="d21fe31c-4b65-4647-b50b-da90237f11e7" configVersion="42cb0893b21bf04da14957e8f96f95ea00000000"/>
 		<Metadata name="CommonModule.РаботаСДокументами.Module" id="d21fe31c-4b65-4647-b50b-da90237f11e7.0" configVersion="d30aa2f1ceb8bd43abc5eefdaf8565f200000000"/>
 		<Metadata name="CommonModule.РаботаСоСправочниками" id="5b70f9bf-19da-491d-a506-a6775dab21a5" configVersion="ac2be192e09c1a44970c956d96bdaccf00000000"/>
 		<Metadata name="CommonModule.РаботаСоСправочниками.Module" id="5b70f9bf-19da-491d-a506-a6775dab21a5.0" configVersion="9d24ba582dd4a04799fafce500d6b33c00000000"/>
-		<Metadata name="Configuration.ГайдукВладислав" id="96b597d5-cbc2-4bff-b635-1c6ef2c34996" configVersion="4071e07f36c22b469567dabf5669b0f100000000"/>
+		<Metadata name="Configuration.ГайдукВладислав" id="96b597d5-cbc2-4bff-b635-1c6ef2c34996" configVersion="818fafb270d73546ae1e5f0be2e8ede500000000"/>
 		<Metadata name="Configuration.ГайдукВладислав.CommandInterface" id="de1c2c00-b170-4d78-8c2b-920e2e7a23da.a" configVersion="65cc96701b1c054eb12153d9357548bb00000000"/>
 		<Metadata name="Document.ОказаниеУслуги" id="4ea04b86-273d-465d-b3b1-c07454c5c84e" configVersion="cbcc8134e3af1e46b24fa67b1e30ae1d00000000">
 			<Metadata name="Document.ОказаниеУслуги.TabularSection.ПереченьНоменклатуры.Attribute.Цена" id="00c1a59f-eef8-4a85-9a24-bd2da4b0d4ba"/>
@@ -71,6 +78,13 @@
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Материал" id="31c419f4-f537-4dd6-ab40-afe49088d4d2"/>
 			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Услуга" id="3ddb585b-d960-4e98-b261-00f6f2e163c1"/>
 		</Metadata>
+		<Metadata name="InformationRegister.ЗначенияСвойствНоменклатуры" id="5999afe0-c883-4807-b17b-de52eb6a9d4c" configVersion="7bf4ab210f581a43bc4bba1807a74ab400000000">
+			<Metadata name="InformationRegister.ЗначенияСвойствНоменклатуры.Resource.Значение" id="0f8becbf-2e28-49f1-8607-fa3dd2e29c02"/>
+			<Metadata name="InformationRegister.ЗначенияСвойствНоменклатуры.Dimension.НаборСвойств" id="136cdc70-33ff-43e5-9021-83c442ff45ee"/>
+			<Metadata name="InformationRegister.ЗначенияСвойствНоменклатуры.Dimension.ВидСвойства" id="21688793-f50e-49da-b76f-2681f0fe490e"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ЗначенияСвойствНоменклатуры.Form.ФормаСписка" id="9a5053ea-7906-4701-a8bf-f55788268660" configVersion="53b6bd8cc9b324469e8d0bf64d31140500000000"/>
+		<Metadata name="InformationRegister.ЗначенияСвойствНоменклатуры.Form.ФормаСписка.Form" id="9a5053ea-7906-4701-a8bf-f55788268660.0" configVersion="003c775c0fe9054598ddc09b79dd9a6400000000"/>
 		<Metadata name="InformationRegister.Цены" id="48442074-c0c8-4f0d-8c36-16dbc75d5fe5" configVersion="d715abf05738074698c4b8113dce283e00000000">
 			<Metadata name="InformationRegister.Цены.Dimension.Номенклатура" id="d0440127-efb3-435a-bbec-9fd80d20e8a0"/>
 			<Metadata name="InformationRegister.Цены.Resource.Цена" id="ed253f1e-6a63-4bf0-923b-0aea662318a1"/>
